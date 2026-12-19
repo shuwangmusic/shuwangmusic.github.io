@@ -35,7 +35,7 @@ nav_order: 4
 </style>
 
 <p class="cooking-intro">
-  Cooking can be viewed as experimenting with various materials or elements that can randomly sparkle with each other, and then they are flavored through chemical reactions.
+  Cooking can be viewed as experimenting with various materials or elements that can randomly sparkle with each other, and then they are flavored and chemical actioned harmoniously.
 </p>
 
 <div class="work">
