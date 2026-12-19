@@ -59,7 +59,7 @@ To show them again, delete this line and the matching "endcomment" line below.
   <div style="white-space: nowrap; opacity: 0.7;">2023 – 2024</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
-  <div><strong>B.Sc., Majors in Mathematics and Computer Science; Minor in Music Technology</strong><br>University of British Columbia · Vancouver, BC</div>
+  <div><strong>B.Sc., Major in Mathematics and Major in Computer Science; Minor in Music Technology</strong><br>University of British Columbia · Vancouver, BC</div>
   <div style="white-space: nowrap; opacity: 0.7;">2018 – 2023</div>
 </div>
 
