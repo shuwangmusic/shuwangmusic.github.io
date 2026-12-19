@@ -13,9 +13,9 @@ nav_order: 2
   /* Hide the empty left column for venue labels (abbr) and let each paper use the full width. */
   .publications .abbr { display: none !important; }
   .publications .col-sm-8 { flex: 0 0 100% !important; max-width: 100% !important; width: 100% !important; }
-  /* Master's thesis entry: show only the title line and PDF button (hide author name). */
-  #wang2024thesis .author, #wang2024thesis .periodical { display: none !important; }
-  /* Course projects: show e.g. "University of Oxford, May 2024" on one line
+  /* Master's thesis entry: show the title, the "Supervised by" note and the PDF button (hide author name and year). */
+  #wang2024thesis .author, #wang2024thesis > .periodical:nth-child(3) { display: none !important; }
+  /* Course projects: show e.g. "University of Oxford, Supervised by Prof. Shiwei Liu, May 2024" on one line
      (the theme puts the note on its own line below the date).
      To add another entry, add its ID (e.g. #wang2026example) to every selector below. */
   #wang2025solaris, #wang2024pegasos, #wang2024westnile { display: flex !important; flex-wrap: wrap; }

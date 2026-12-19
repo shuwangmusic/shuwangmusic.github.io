@@ -32,7 +32,7 @@ latest_posts:
   .social .contact-icons { font-size: 2.5rem !important; }
 </style>
 
-Hello! I'm Shu🌲, a Ph.D. student in Music Composition at the University of California, Berkeley, affiliated with the Center for New Music and Audio Technologies (CNMAT). I am fortunate to be working under the supervision of Professor Carmine Cella. Previously, I studied at the University of Oxford and the University of British Columbia.
+Hello! I'm Shu🌲, a Ph.D. student in Music Composition at the University of California, Berkeley, affiliated with <a href="https://cnmat.berkeley.edu" target="_blank" rel="noopener">the Center for New Music and Audio Technologies (CNMAT)</a>. I am fortunate to be working under the supervision of <a href="https://music.berkeley.edu/people/carmine-emanuele-cella" target="_blank" rel="noopener">Professor Carmine Cella</a>. Previously, I studied at the University of Oxford and the University of British Columbia with <a href="https://music.ubc.ca/profile/keith-hamel/" target="_blank" rel="noopener">Prof. Keith Hamel</a> and <a href="https://music.ubc.ca/profile/robert-pritchard/" target="_blank" rel="noopener">Prof. Bob Pritchard</a>(Dr.Bob!).
 
 My research interests include music style transfer, spatial audio design, creative music composition, immersive music technology, and artistic collaborations. I play the violin, piano, and bongo drums, and I am also a traditional Chinese soprano singer. Additionally, I love collecting musical instruments! If you share similar research interests, feel free to reach out via email (shuwang@berkeley.edu) or Instagram (@shu_ww_). I'd love to connect!
 
@@ -72,15 +72,15 @@ To show them again, delete this line and the matching "endcomment" line below.
   <div style="white-space: nowrap; opacity: 0.7;">Aug 2026 – Present</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
-  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Optimization Lab, University of British Columbia · Supervisor: Prof. Mark Schmidt</div>
+  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Optimization Lab, University of British Columbia · Supervisor: <a href="https://www.cs.ubc.ca/~schmidtm/" target="_blank" rel="noopener">Prof. Mark Schmidt</a></div>
   <div style="white-space: nowrap; opacity: 0.7;">May 2023 – Aug 2023</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
-  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Generative AI Lab, University of British Columbia · Supervisor: Prof. Frank Wood</div>
+  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Generative AI Lab, University of British Columbia · Supervisor: <a href="https://www.cs.ubc.ca/~fwood/" target="_blank" rel="noopener">Prof. Frank Wood</a></div>
   <div style="white-space: nowrap; opacity: 0.7;">May 2023 – Aug 2023</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
-  <div><strong>Data Scientist Intern</strong><br>Amplify, Royal Bank of Canada · Toronto, ON<br><span style="opacity: 0.85;">Co-inventor, U.S. Patent <em>US12541577B2</em>: <em>Systems and Methods for Facilitating Client Authentication</em></span></div>
+  <div><strong>Data Scientist Intern</strong><br><a href="https://jobs.rbc.com/ca/en/amplify" target="_blank" rel="noopener">Amplify</a>, Royal Bank of Canada · Toronto, ON<br><span style="opacity: 0.85;">Co-inventor, U.S. Patent <em>US12541577B2</em>: <em>Systems and Methods for Facilitating Client Authentication</em></span></div>
   <div style="white-space: nowrap; opacity: 0.7;">May 2022 – Aug 2022</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
