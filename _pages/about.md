@@ -30,9 +30,6 @@ latest_posts:
   .post-title .font-weight-bold { font-weight: inherit !important; }
   /* Size of the social icons (email, LinkedIn) at the bottom. The theme default is 4rem. */
   .social .contact-icons { font-size: 2.5rem !important; }
-  /* The site title is 🌲 (navbar), but the About heading shows the full name. */
-  .post-title { visibility: hidden; position: relative; }
-  .post-title::after { content: "Shu Wang"; visibility: visible; position: absolute; left: 0; top: 0; }
 </style>
 
 Hello! I'm Shu🌲, a Ph.D. student in Music Composition at the University of California, Berkeley, affiliated with the Center for New Music and Audio Technologies (CNMAT). I am fortunate to be working under the supervision of Professor Carmine Cella. Previously, I studied at the University of Oxford and the University of British Columbia.
