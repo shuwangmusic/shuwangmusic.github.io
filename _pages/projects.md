@@ -49,7 +49,7 @@ nav_order: 3
 <!-- ============================== UNE JOURNÉE ============================== -->
 <div class="work">
   <h2>Une Journée <span class="sub">In Collaboration with Distinguished Recorder Artist Toshiya Suzuki</span><span class="date">May 2026</span></h2>
-  <p class="desc">Inspired by the Japanese artist Yoko Ono, my work explores how music can be intertwined with daily life. Humans perceive the world through diverse sensory perspectives. In my piece <em>Une journée</em>, I compose five movements that reflect different emotions shaping our experience of the world, capturing how these shifting sensations unfold throughout a day.</p>
+  <p class="desc">Inspired by the Japanese artist Yoko Ono, my work explores how music can be intertwined with daily life. Humans perceive the world through diverse sensory perspectives. In my piece <em>Une Journée</em>, I compose five movements that reflect different emotions shaping our experience of the world, capturing how these shifting sensations unfold throughout a day.</p>
   <div class="media">
     <video src="{{ '/assets/video/music/une_journee.mp4' | relative_url }}" poster="{{ '/assets/video/music/une_journee_poster.jpg' | relative_url }}"
       controls playsinline preload="metadata"></video>
