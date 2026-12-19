@@ -1,34 +1,99 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: shu_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+# news / selected publications are placed manually in the body below,
+# so that "Interests" can come after them. Keep these switched off here.
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<style>
+  /* Always reserve scrollbar space so the navbar does not shift between short and long pages. */
+  html { overflow-y: scroll; }
+  /* Show the first name in the page title at normal weight (the theme makes it bold). */
+  .post-title .font-weight-bold { font-weight: inherit !important; }
+  /* Size of the social icons (email, LinkedIn) at the bottom. The theme default is 4rem. */
+  .social .contact-icons { font-size: 2.5rem !important; }
+  /* The site title is 🌲 (navbar), but the About heading shows the full name. */
+  .post-title { visibility: hidden; position: relative; }
+  .post-title::after { content: "Shu Wang"; visibility: visible; position: absolute; left: 0; top: 0; }
+</style>
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Hello! I'm Shu🌲, a Ph.D. student in Music Composition at the University of California, Berkeley, affiliated with the Center for New Music and Audio Technologies (CNMAT). I am fortunate to be working under the supervision of Professor Carmine Cella. Previously, I studied at the University of Oxford and the University of British Columbia.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My research interests include music style transfer, spatial audio design, creative music composition, immersive music technology, and artistic collaborations. I play the violin, piano, and bongo drums, and I am also a traditional Chinese soprano singer. Additionally, I love collecting musical instruments! If you share similar research interests, feel free to reach out via email (shuwang@berkeley.edu) or Instagram (@shu_ww_). I'd love to connect!
+
+{% comment %} News and selected publications are turned off for now.
+To show them again, delete this line and the matching "endcomment" line below.
+
+<h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
+{% include news.liquid limit=true %}
+
+<h2><a href="{{ '/Paper/' | relative_url }}" style="color: inherit">selected publications</a></h2>
+{% include selected_papers.liquid %}
+{% endcomment %}
+
+<div style="height: 6rem;"></div>
+
+## Education
+
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Ph.D. in Music Composition</strong><br>University of California, Berkeley · Berkeley, CA</div>
+  <div style="white-space: nowrap; opacity: 0.7;">2025 – Present</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>M.Sc. in Mathematical Modelling and Scientific Computing</strong><br>University of Oxford · Oxford, UK</div>
+  <div style="white-space: nowrap; opacity: 0.7;">2023 – 2024</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>B.Sc., Majors in Mathematics and Computer Science; Minor in Music Technology</strong><br>University of British Columbia · Vancouver, BC</div>
+  <div style="white-space: nowrap; opacity: 0.7;">2018 – 2023</div>
+</div>
+
+<div style="height: 3rem;"></div>
+
+## Work Experience
+
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Graduate Student Researcher</strong><br>University of California, Berkeley · Berkeley, CA<br><span style="opacity: 0.85;">Supervising undergraduate student research projects</span></div>
+  <div style="white-space: nowrap; opacity: 0.7;">Aug 2026 – Present</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Optimization Lab, University of British Columbia · Supervisor: Prof. Mark Schmidt</div>
+  <div style="white-space: nowrap; opacity: 0.7;">May 2023 – Aug 2023</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Undergraduate Research Assistant, Computer Science</strong><br>Generative AI Lab, University of British Columbia · Supervisor: Prof. Frank Wood</div>
+  <div style="white-space: nowrap; opacity: 0.7;">May 2023 – Aug 2023</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Data Scientist Intern</strong><br>Amplify, Royal Bank of Canada · Toronto, ON<br><span style="opacity: 0.85;">Co-inventor, U.S. Patent <em>US12541577B2</em>: <em>Systems and Methods for Facilitating Client Authentication</em></span></div>
+  <div style="white-space: nowrap; opacity: 0.7;">May 2022 – Aug 2022</div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
+  <div><strong>Data Scientist Intern</strong><br>DNA Group, Royal Bank of Canada · Toronto, ON</div>
+  <div style="white-space: nowrap; opacity: 0.7;">Jan 2021 – Aug 2021</div>
+</div>
+
+
+<div style="height: 3rem;"></div>
+
+## Interests
+
+Beyond my academic work, I enjoy cooking, exercising (yoga, Pilates, swimming, running, etc.), and exploring interesting philosophical ideas! I also like playing chess and other strategy board games (Go, Xiangqi, Chinese military chess, etc.). If you share any of these interests, let's play together sometime!
