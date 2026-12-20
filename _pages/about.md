@@ -88,7 +88,6 @@ To show them again, delete this line and the matching "endcomment" line below.
   <div style="white-space: nowrap; opacity: 0.7;">Jan 2021 – Aug 2021</div>
 </div>
 
-
 <div style="height: 3rem;"></div>
 
 ## Interests

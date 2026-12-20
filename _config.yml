@@ -4,7 +4,7 @@
 
 title: Shu Wang # the website title (if blank, full name will be used instead; "blank" makes the first name bold in the navbar)
 first_name: Shu
-middle_name: 
+middle_name:
 last_name: Wang
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"

@@ -2,7 +2,7 @@
 layout: page
 permalink: /Paper/
 title: Paper
-description: 
+description:
 nav: true
 nav_order: 2
 ---
@@ -53,6 +53,7 @@ nav_order: 2
 
 <!-- Mobi project demo video (file: assets/video/mobi.mp4) -->
 <!-- To change the size, edit max-width below (e.g. 500px smaller, 800px bigger, 100% full width). -->
+
 <video src="{{ '/assets/video/mobi.mp4' | relative_url }}" poster="{{ '/assets/video/mobi_poster.jpg' | relative_url }}"
   controls muted playsinline preload="metadata"
   style="display: block; width: 100%; max-width: 600px; border-radius: 6px; border: 1px solid rgba(0,0,0,0.1); margin-top: 0.5rem;"></video>
