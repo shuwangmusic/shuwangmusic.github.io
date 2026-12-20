@@ -55,7 +55,7 @@ To show them again, delete this line and the matching "endcomment" line below.
   <div style="white-space: nowrap; opacity: 0.7;">2025 – Present</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
-  <div><strong>M.Sc. in Mathematical Modelling and Scientific Computing</strong><br>University of Oxford · Oxford, UK</div>
+  <div><strong>M.Sc. in Mathematical Modelling and Scientific Computing</strong><br>University of Oxford, Kellogg College · Oxford, UK</div>
   <div style="white-space: nowrap; opacity: 0.7;">2023 – 2024</div>
 </div>
 <div style="display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 0.9rem;">
