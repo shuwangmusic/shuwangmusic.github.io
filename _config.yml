@@ -8,7 +8,7 @@ middle_name:
 last_name: Wang
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Shu Wang is a Ph.D. student in Music Composition at the University of California, Berkeley (UC Berkeley), affiliated with CNMAT, working with Professor Carmine Cella.
+  Shu Wang is a PhD researcher and composer at UC Berkeley CNMAT, specializing in Music AI, music style transfer, computer music, and spatial audio.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
