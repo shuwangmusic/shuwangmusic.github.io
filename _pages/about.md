@@ -32,7 +32,31 @@ latest_posts:
   .social .contact-icons { font-size: 2.5rem !important; }
 </style>
 
-Hello! I'm Shu🌲, a Ph.D. student in Music Composition at the University of California, Berkeley, affiliated with the <a href="https://cnmat.berkeley.edu" target="_blank" rel="noopener">Center for New Music and Audio Technologies (CNMAT)</a>. I am fortunate to be working under the supervision of <a href="https://music.berkeley.edu/people/carmine-emanuele-cella" target="_blank" rel="noopener">Prof. Carmine Cella</a>. Previously, I studied at the University of Oxford and the University of British Columbia with <a href="https://music.ubc.ca/profile/keith-hamel/" target="_blank" rel="noopener">Prof. Keith Hamel</a> and <a href="https://music.ubc.ca/profile/robert-pritchard/" target="_blank" rel="noopener">Prof. Bob Pritchard</a> (Dr.Bob!).
+<!-- Tells search engines this page is about a person (Shu Wang at UC Berkeley). Not shown on the page. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shu Wang",
+  "url": "https://shuwangmusic.github.io/",
+  "image": "https://shuwangmusic.github.io/assets/img/shu_pic.jpg",
+  "jobTitle": "Ph.D. Student in Music Composition",
+  "description": "Shu Wang is a Ph.D. student in Music Composition at UC Berkeley, affiliated with CNMAT, working on music style transfer, spatial audio, and music technology.",
+  "email": "mailto:shuwang@berkeley.edu",
+  "affiliation": [
+    { "@type": "CollegeOrUniversity", "name": "University of California, Berkeley", "alternateName": "UC Berkeley", "url": "https://www.berkeley.edu" },
+    { "@type": "ResearchOrganization", "name": "Center for New Music and Audio Technologies (CNMAT)", "url": "https://cnmat.berkeley.edu" }
+  ],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Oxford", "url": "https://www.ox.ac.uk" },
+    { "@type": "CollegeOrUniversity", "name": "University of British Columbia", "url": "https://www.ubc.ca" }
+  ],
+  "knowsAbout": ["Music composition", "Music style transfer", "Spatial audio", "Computer music", "Music AI"],
+  "sameAs": ["https://www.linkedin.com/in/shu-wang-ab906819a", "https://www.instagram.com/shu_ww_/"]
+}
+</script>
+
+Hello! I'm Shu🌲, a Ph.D. student in Music Composition at UC Berkeley, affiliated with the <a href="https://cnmat.berkeley.edu" target="_blank" rel="noopener">Center for New Music and Audio Technologies (CNMAT)</a>. I am fortunate to be working under the supervision of <a href="https://music.berkeley.edu/people/carmine-emanuele-cella" target="_blank" rel="noopener">Prof. Carmine Cella</a>. Previously, I studied at the University of Oxford and the University of British Columbia with <a href="https://music.ubc.ca/profile/keith-hamel/" target="_blank" rel="noopener">Prof. Keith Hamel</a> and <a href="https://music.ubc.ca/profile/robert-pritchard/" target="_blank" rel="noopener">Prof. Bob Pritchard</a> (Dr.Bob!).
 
 My research interests include music style transfer, spatial audio design, creative music composition, immersive music technology, and artistic collaborations. I play the violin, piano, and bongo drums, and I am also a traditional Chinese soprano singer. Additionally, I love collecting musical instruments! If you share similar research interests, feel free to reach out via email (shuwang@berkeley.edu) or Instagram (@shu_ww_). I'd love to connect!
 
